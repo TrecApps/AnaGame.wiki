@@ -1,5 +1,3 @@
-# Anagame (for Windows)
-
 ## Status: Not ready for Cloning/forking
 
 **Development OS:** Windows 10  
