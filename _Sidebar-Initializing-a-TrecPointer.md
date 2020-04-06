@@ -33,7 +33,7 @@ In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call 
 
 The idea behind smart pointers is that developers should be inoculated from the inherit dangers of using raw pointers. To that end, the TrecPointer keeps the Constructor that takes in a raw pointer private (the TrecPointerKey has access).  
 
-`
+    `
     ExampleClass *raw_example = new ExampleClass(i, c);
 
     TrecPointer<ExampleClass> tc_example(raw_example); // Compile Error!
