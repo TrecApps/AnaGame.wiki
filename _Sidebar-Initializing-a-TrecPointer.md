@@ -41,6 +41,7 @@ The idea behind smart pointers is that developers should be inoculated from the 
     std::shared_ptr<ExampleClass> sp_example(raw_example); // Can work!
     std::shared_ptr<ExampleClass> sp_example_2(raw_example); // DANGER!
 ` 
+
 ## TrecPointerSoft
 
 _TrecPointerSoft<T>_ is a type of smart pointer that shares a counter with the standard _TrecPointer<T>_ but does not increase or decrease the counter. The idea behind it is to avoid a circular reference that would prevent the counter from reaching zero. 
@@ -48,6 +49,7 @@ _TrecPointerSoft<T>_ is a type of smart pointer that shares a counter with the s
 It can be compared to _std::weak_ptr_.
 
 To get a _TrecPointerSoft<T>_ from a _TrecPointer<T>_ (and vice versa), use the TrecPointerKey:  
+
 `
     TrecPointer<ExampleClass> tc_example // initialize
 
@@ -59,6 +61,7 @@ To get a _TrecPointerSoft<T>_ from a _TrecPointer<T>_ (and vice versa), use the 
 ## SetSelf
 
 In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes are expected to hold a TrecSoftPointer to themselves. Here is an example of a class that provides such a method:  
+
 `
     // SelfExample.h
     class SelfExample
@@ -90,6 +93,7 @@ In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes a
 `
 
 In this scenario, it is better to use the TrecPointerKey::GetNewSelfTrecPointer<T> function as follows:  
+
 `
     TrecPointer<SelfExample> tc_self = TrecPointerKey::GetNewSelfTrecPointer<SelfExample>();
 `
