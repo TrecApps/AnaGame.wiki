@@ -3,7 +3,7 @@ For this page, we'll only focus on the basic TrecPointer<T>.
 
 To create a new object, you would use the TrecPointerKey, which is a utility class that provides factory methods.
 
-Suppose we have this class:
+Suppose we have this class:  
 `
 class ExampleClass
 {
@@ -14,7 +14,7 @@ public:
 };
 `
 
-In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:
+In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:  
 `
 int i = 2;
 char c = 'c';
@@ -29,7 +29,7 @@ TrecPointer<ExampleClass> tc_example_3(tc_example);
 
 ## No Raw Pointers?
 
-The idea behind smart pointers is that developers should be inoculated from the inherit dangers of using raw pointers. To that end, the TrecPointer keeps the Constructor that takes in a raw pointer private (the TrecPointerKey has access).
+The idea behind smart pointers is that developers should be inoculated from the inherit dangers of using raw pointers. To that end, the TrecPointer keeps the Constructor that takes in a raw pointer private (the TrecPointerKey has access).  
 
 `
 ExampleClass *raw_example = new ExampleClass(i, c);
@@ -45,7 +45,7 @@ _TrecPointerSoft<T>_ is a type of smart pointer that shares a counter with the s
 
 It can be compared to _std::weak_ptr_.
 
-To get a _TrecPointerSoft<T>_ from a _TrecPointer<T>_ (and vice versa), use the TrecPointerKey:
+To get a _TrecPointerSoft<T>_ from a _TrecPointer<T>_ (and vice versa), use the TrecPointerKey:  
 `
 TrecPointer<ExampleClass> tc_example // initialize
 
@@ -56,7 +56,7 @@ TrecPointer<ExampleClass> tc_example_2 = TrecPointerKey::GetTrecPointerFromSoft<
 
 ## SetSelf
 
-In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes are expected to hold a TrecSoftPointer to themselves. Here is an example of a class that provides such a method:
+In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes are expected to hold a TrecSoftPointer to themselves. Here is an example of a class that provides such a method:  
 `
 // SelfExample.h
 class SelfExample
@@ -87,7 +87,7 @@ TrecPointer<SelfExample> SelfExample::GetSelf()
 }
 `
 
-In this scenario, it is better to use the TrecPointerKey::GetNewSelfTrecPointer<T> function as follows:
+In this scenario, it is better to use the TrecPointerKey::GetNewSelfTrecPointer<T> function as follows:  
 `
 TrecPointer<SelfExample> tc_self = TrecPointerKey::GetNewSelfTrecPointer<SelfExample>();
 `
