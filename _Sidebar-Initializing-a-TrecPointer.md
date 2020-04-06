@@ -5,26 +5,26 @@ To create a new object, you would use the TrecPointerKey, which is a utility cla
 
 Suppose we have this class:  
 `
-class ExampleClass
-{
-public:
-    ExampleClass(int i, char c);
-/// Code for the rest of the class
+    class ExampleClass
+    {
+    public:
+        ExampleClass(int i, char c);
+    /// Code for the rest of the class
 
-};
+    };
 `
 
 In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:  
 `
-int i = 2;
-char c = 'c';
-TrecPointer<ExampleClass> tc_example = TrecPointerKey::GetNewTrecPointer<ExampleClass>(i, c);
+    int i = 2;
+    char c = 'c';
+    TrecPointer<ExampleClass> tc_example = TrecPointerKey::GetNewTrecPointer<ExampleClass>(i, c);
 
-// Example of assigning TrecPointers
-TrecPointer<ExampleClass> tc_example_2 = tc_example;
+    // Example of assigning TrecPointers
+    TrecPointer<ExampleClass> tc_example_2 = tc_example;
 
-// Using the copy constructor
-TrecPointer<ExampleClass> tc_example_3(tc_example);
+    // Using the copy constructor
+    TrecPointer<ExampleClass> tc_example_3(tc_example);
 `
 
 ## No Raw Pointers?
@@ -32,12 +32,12 @@ TrecPointer<ExampleClass> tc_example_3(tc_example);
 The idea behind smart pointers is that developers should be inoculated from the inherit dangers of using raw pointers. To that end, the TrecPointer keeps the Constructor that takes in a raw pointer private (the TrecPointerKey has access).  
 
 `
-ExampleClass *raw_example = new ExampleClass(i, c);
+    ExampleClass *raw_example = new ExampleClass(i, c);
 
-TrecPointer<ExampleClass> tc_example(raw_example); // Compile Error!
+    TrecPointer<ExampleClass> tc_example(raw_example); // Compile Error!
 
-std::shared_ptr<ExampleClass> sp_example(raw_example); // Can work!
-std::shared_ptr<ExampleClass> sp_example_2(raw_example); // DANGER!
+    std::shared_ptr<ExampleClass> sp_example(raw_example); // Can work!
+    std::shared_ptr<ExampleClass> sp_example_2(raw_example); // DANGER!
 ` 
 ## TrecPointerSoft
 
@@ -47,49 +47,49 @@ It can be compared to _std::weak_ptr_.
 
 To get a _TrecPointerSoft<T>_ from a _TrecPointer<T>_ (and vice versa), use the TrecPointerKey:  
 `
-TrecPointer<ExampleClass> tc_example // initialize
+    TrecPointer<ExampleClass> tc_example // initialize
 
-TrecPointerSoft<ExampleClass> tc_soft_example = TrecPointerKey::GetSoftPointerFromTrec<ExampleClass>(tc_example);
+    TrecPointerSoft<ExampleClass> tc_soft_example = TrecPointerKey::GetSoftPointerFromTrec<ExampleClass>(tc_example);
 
-TrecPointer<ExampleClass> tc_example_2 = TrecPointerKey::GetTrecPointerFromSoft<ExampleClass>(tc_soft_example);
+    TrecPointer<ExampleClass> tc_example_2 = TrecPointerKey::GetTrecPointerFromSoft<ExampleClass>(tc_soft_example);
 `
 
 ## SetSelf
 
 In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes are expected to hold a TrecSoftPointer to themselves. Here is an example of a class that provides such a method:  
 `
-// SelfExample.h
-class SelfExample
-{
-public: 
-    SelfExample();
-    void SetSelf(TrecPointer<SelfExample> self);
-    TrecPointer<SelfExample> GetSelf();
-private:
-    TrecPointerSelf<SelfExample> self;
-};
+    // SelfExample.h
+    class SelfExample
+    {
+    public: 
+        SelfExample();
+        void SetSelf(TrecPointer<SelfExample> self);
+        TrecPointer<SelfExample> GetSelf();
+    private:
+        TrecPointerSelf<SelfExample> self;
+    };
 
-// SelfExample.cpp
-SelfExample::SelfExample()
-{
-    // Code goes here
-}
+    // SelfExample.cpp
+    SelfExample::SelfExample()
+    {
+        // Code goes here
+    }
 
-void SelfExample::SetSelf(TrecPointer<SelfExample> self)
-{
-    if(self.Get() != this) throw L"Error";
-    this->self = TrecPointerKey::GetSoftPointerFromTrec<SelfExample>(self);
-}
+    void SelfExample::SetSelf(TrecPointer<SelfExample> self)
+    {
+        if(self.Get() != this) throw L"Error";
+        this->self = TrecPointerKey::GetSoftPointerFromTrec<SelfExample>(self);
+    }
 
-TrecPointer<SelfExample> SelfExample::GetSelf()
-{
-    return TrecPointerKey::GetTrecPointerFromSoft<SelfExample>(self);
-}
+    TrecPointer<SelfExample> SelfExample::GetSelf()
+    {
+        return TrecPointerKey::GetTrecPointerFromSoft<SelfExample>(self);
+    }
 `
 
 In this scenario, it is better to use the TrecPointerKey::GetNewSelfTrecPointer<T> function as follows:  
 `
-TrecPointer<SelfExample> tc_self = TrecPointerKey::GetNewSelfTrecPointer<SelfExample>();
+    TrecPointer<SelfExample> tc_self = TrecPointerKey::GetNewSelfTrecPointer<SelfExample>();
 `
 
 #### Anagame Classes with a SetSelf Method:
