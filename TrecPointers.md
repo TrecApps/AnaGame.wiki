@@ -1,1 +1,13 @@
-TrecPointers
+TrecPointers are Anagame's means of memory management. As Anagame is a C++ project, it is up to our code to call _delete_ (or _Release()_ for COM objects such as those provided by DirectX). Most C++ project rely upon Smart Pointers to handle the calls to _delete_ and Anagame is no different.  
+
+What differentiates Anagame from other projects is that it provides it's own Smart Pointers, the most basic type of which is the TrecPointer<T>.  
+
+### Note: Do not attempt to mix TrecPointers with Smart Pointers outside of Anagame (such as those from the C++ Standard Library or the Boost Library). There is no way to have a TrecPointer share a counter with an std::shared_ptr, for example.  
+
+There are multiple types of TrecPointers currently available:
+
+* **TrecPointer<T>:** basic Smart pointer for Anagame
+* **TrecPointerSoft<T>:** Smart pointer meant to share the counter with TrecPointer's but does not change the counter. This can be comparable to std::weak_ptr
+* **TrecSubPointer<T, U>:** Smart pointer that is optimized for type U, which is assumed to be a sub-class of type T
+* **TrecSubPointerSoft<T, U>:** Soft version of the TrecSubPointer<T,U>, meaning it does not increase or decrease the counter.
+* **TrecComPointer<T>:** Used for COM objects provided by DirectX
