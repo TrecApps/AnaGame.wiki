@@ -5,7 +5,7 @@ To create a new object, you would use the TrecPointerKey, which is a utility cla
 
 Suppose we have this class:  
 
-    `
+`
     class ExampleClass
     {
     public:
@@ -13,7 +13,7 @@ Suppose we have this class:
     /// Code for the rest of the class
     
     };
-    `
+`
 
 In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:  
 `
