@@ -16,6 +16,7 @@ Suppose we have this class:
     `
 
 In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:  
+
     `
     int i = 2;
     char c = 'c';
