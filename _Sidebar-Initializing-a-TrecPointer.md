@@ -13,7 +13,7 @@ Suppose we have this class:
     /// Code for the rest of the class
     
     };
-    `
+    `  
 
 In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:  
 
@@ -27,7 +27,7 @@ In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call 
 
     // Using the copy constructor
     TrecPointer<ExampleClass> tc_example_3(tc_example);
-    `
+    `  
 
 ## No Raw Pointers?
 
@@ -40,7 +40,7 @@ The idea behind smart pointers is that developers should be inoculated from the 
 
     std::shared_ptr<ExampleClass> sp_example(raw_example); // Can work!
     std::shared_ptr<ExampleClass> sp_example_2(raw_example); // DANGER!
-` 
+    `  
 
 ## TrecPointerSoft
 
@@ -50,19 +50,19 @@ It can be compared to _std::weak_ptr_.
 
 To get a _TrecPointerSoft<T>_ from a _TrecPointer<T>_ (and vice versa), use the TrecPointerKey:  
 
-`
+    `
     TrecPointer<ExampleClass> tc_example // initialize
 
     TrecPointerSoft<ExampleClass> tc_soft_example = TrecPointerKey::GetSoftPointerFromTrec<ExampleClass>(tc_example);
 
     TrecPointer<ExampleClass> tc_example_2 = TrecPointerKey::GetTrecPointerFromSoft<ExampleClass>(tc_soft_example);
-`
+    `  
 
 ## SetSelf
 
 In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes are expected to hold a TrecSoftPointer to themselves. Here is an example of a class that provides such a method:  
 
-`
+    `
     // SelfExample.h
     class SelfExample
     {
@@ -90,13 +90,13 @@ In Anagame, some classes provide the _SetSelf(TrecPointer<T>)_ . These classes a
     {
         return TrecPointerKey::GetTrecPointerFromSoft<SelfExample>(self);
     }
-`
+    `  
 
 In this scenario, it is better to use the TrecPointerKey::GetNewSelfTrecPointer<T> function as follows:  
 
-`
+    `
     TrecPointer<SelfExample> tc_self = TrecPointerKey::GetNewSelfTrecPointer<SelfExample>();
-`
+    `  
 
 #### Anagame Classes with a SetSelf Method:
 * TControl (Anaface)
