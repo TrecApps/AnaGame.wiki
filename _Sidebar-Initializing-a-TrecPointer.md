@@ -5,7 +5,7 @@ To create a new object, you would use the TrecPointerKey, which is a utility cla
 
 Suppose we have this class:  
 
-`
+    `
     class ExampleClass
     {
     public:
@@ -13,10 +13,10 @@ Suppose we have this class:
     /// Code for the rest of the class
     
     };
-`
+    `
 
 In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call this function:  
-`
+    `
     int i = 2;
     char c = 'c';
     TrecPointer<ExampleClass> tc_example = TrecPointerKey::GetNewTrecPointer<ExampleClass>(i, c);
@@ -26,7 +26,7 @@ In order to get a TrecPointer to a new Instance of _ExampleClass_ We would call 
 
     // Using the copy constructor
     TrecPointer<ExampleClass> tc_example_3(tc_example);
-`
+    `
 
 ## No Raw Pointers?
 
