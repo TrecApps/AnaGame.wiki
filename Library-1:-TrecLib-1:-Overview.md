@@ -1,0 +1,28 @@
+The TrecLib Library is the bottom-most library for Anagame. It is responsible for managing core classes and abstract classes that upper-libraries might need. Chief among them are:  
+
+* **TObject:** the core class. Most (not all) classes in Anagame are derived from TObject  
+
+* **TrecPointers:** Found in _TrecReference.h_ These have their own section
+
+* **TString:** Anagame's dedicated String class. Note, this string uses Unicode-16 as the encoding  
+
+* **TFile:** Anagame's dedicated File class. This class allows read and write operations to be performed  
+
+* **TFileShell:** An object that can provide basic information about a file on the Computer
+* **TDirectory:** Sub-class of TFileShell, this type is returned if the provided path is a Directory/Folder and can list the contents of the Folder
+
+* **TObjectNode:** An Abstract class that provides an interface through which Tree's can easily be browsed and read from. It is up to Sub-Classes to manage the node relation-ships
+* **TFileNode:** A Sub-class of TObjectNode that focuses on Files in a given directory
+
+* **TArray<T>:** The first Array Type offered by Anagame, this type holds TrecPointers of type T (may be depricated soon).
+* **TDataArray<T>:** the major Array Type that holds data close together and can be compared to std::vector
+* **TTrecPointerArray<T>:** Variation of the TDataArray that holds TrecPointers to the actual data
+* **TMap<T>:** Map collection that uses TString as keys
+
+* **TShell:** Manages shell operations for use in Anagame command-line controls. Holds Processes
+
+* **DirectoryInterface:** Set of functions that allow quick access to special folders as well as _Shadow Folders_
+* **Configuration:** manages properties used to customize Anagame
+* **PathConfiguration:** Holds path information for programs outside of Anagame that the _TShell_ might call upon.
+
+
