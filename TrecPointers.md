@@ -11,3 +11,16 @@ There are multiple types of TrecPointers currently available:
 * **TrecSubPointer<T, U>:** Smart pointer that is optimized for type U, which is assumed to be a sub-class of type T
 * **TrecSubPointerSoft<T, U>:** Soft version of the TrecSubPointer<T,U>, meaning it does not increase or decrease the counter.
 * **TrecComPointer<T>:** Used for COM objects provided by DirectX
+
+## Before using a TrecPointer, you should perform a NULL check on it
+
+    `
+        if(trec_pointer.Get())
+        {
+            // We have PASSED the null chack, we can now use the trec pointer
+        }
+        else
+        {
+            // We have FAILED the null check, handle issue accordingly
+        }
+    `
