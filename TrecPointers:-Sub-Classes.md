@@ -39,7 +39,7 @@ You now have a pointer that gives you access to U methods/attributes
     TrecSubPointer<T, U> point_2 = TrecPointerKey::GetTrecSubPointerFromTrec<T,U>(trec);
     `  
 
-### Warning: if you get a TrecSubPointer<T,U> from a TrecPointer<T>, you need to do a null check before using it. Even if the TrecPointer<T> has an object, if the type is NOT U, then the TrecSubPointer will effectively return NULL.
+#### Warning: if you get a TrecSubPointer<T,U> from a TrecPointer<T>, you need to do a null check before using it. Even if the TrecPointer<T> has an object, if the type is NOT U, then the TrecSubPointer will effectively return NULL.
 
     `
     if(!trec.Get())
@@ -50,4 +50,14 @@ You now have a pointer that gives you access to U methods/attributes
     {
         // Error, point_2 is initialize but type is not U, so we can't use it
     }
+    `  
+
+### Switching between TrecSubPointer and TrecSubPointerSoft
+
+    `
+    // Assuming a TrecSubPointer<T, U> called sub exists and is initialized
+    TrecSubPointerSoft<T, U> softSub = TrecPointerKey::GetSoftSubPointerFromSub<T, U>(sub);
+
+    // Getting a new TrecSubPointer from the TrecSubPointerSoft
+    TrecSubPointer<T, U> sub_2 = TrecPointerKey::GetSubPointerFromSoft<T, U>(softSub);
     `  
