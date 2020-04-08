@@ -1,0 +1,26 @@
+_TFile_ is Anagame's dedicated File class. It is intended to support multiple encoding types and adapt to the one it thinks the given file is.  
+
+Currently Supported encodings include:  
+* Unicode-16
+* Unicode-16 (little-endian)
+* ASCII
+
+Encodings that should be supported:  
+* Unicode-7
+* Unicode-8
+* Unicode-32
+* Unicode-32 (little-endian)
+* Raw binary
+
+The flags to pass when Opening a file are static UINT's in the TFile:: scope, such as _TFile::t_file_read_ . Here are all the flags available and what they mean:  
+* TFile::t_file_read: Opens the file for reading - the file should already exist
+* TFile::t_file_write: Opens the file for writing
+* TFile::t_file_share_delete: Allows other programs to open the file and delete the file
+* TFile::t_file_share_read: Allows other programs to open the file for reading
+* TFile::t_file_share_write: Allows other programs to open the file for writing
+* TFile::t_file_create_always: Creates a new file or, if it already exists, erases the current contents of the file
+* TFile::t_file_create_new: Creates a new file or FAILS if the file already exists
+* TFile::t_file_open_always: Opens a file if it exists or creates a new one of it does not
+* TFile::t_file_open_existing: Opens a file if it exists or fails if it does not
+* TFile::t_file_truncate_existing: Truncates a file, if it exists or fails if it does not
+
