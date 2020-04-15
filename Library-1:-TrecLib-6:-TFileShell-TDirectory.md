@@ -1,0 +1,34 @@
+# TFileShell
+
+The TFileShell is intended to provide information about a file or Directory. The classes are written such that you access them through a TrecPointer<TFileShell>. The following code showcases how to acquire one:  
+
+    `
+    TString path(L"[some valid path]");
+
+    TrecPointer<TFileShell> fileInfo = TFileShell::GetFileInfo(path);
+
+    if (fileInfo.Get())
+    {
+         // Path was valid, do something with object
+    }
+    `
+
+## TDirectory
+
+If the TString _path_ has a path that references a folder, the _fileInfo_ pointer will hold a *TDirectory*, which extends the _TFileShell_ object to report _true_ when _IsDirectory()_ is called and to provide a list of files/folders held by the folder.  
+
+    `
+    TrecPointer<TFileShell> fileInfo = TFileShell::GetFileInfo(path_to_folder);
+
+    if (fileInfo.Get() && fileInfo->IsDirectory())
+    {
+        TrecSubPointer<TFileShell, TDirectory> folderInfo = TrecPointerKey::GetTrecSubPointerFromTrec<TFileShell, TDirectory>(fileInfo);
+
+        // Note: Ideally, we should do a null check on folderInfo as theoretically we might not have a TDirectory in
+        //     which case the TrecSubPointer would report being null. However, this should not happen as only a 
+        //     TDirectory would return true in a call to "IsDirectory"
+        TDataArray<TrecPointer<TFileShell>> fileList = folderInfo->GetFileListing();
+
+        // Browse the files within the folder
+    }
+    `
