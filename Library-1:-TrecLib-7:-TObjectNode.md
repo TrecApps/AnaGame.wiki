@@ -1,0 +1,18 @@
+# TObjectNode
+
+TObjectNode is an abstract class written to provide an interface for nodes in a tree that are easy to parse. They were provided for the TTreeDataBind Control (found in the Anaface library). It has a list of all the necessary operations needed to extend the node, retract it, Retrieve a certain node, etc. However, it it the responsibility of the subclasses to implement the majority of those operations.  
+
+### Sub-classes
+
+Because the class is abstract, Applications have a lot of flexibility in how they use the TObject node (and the TTreeDataBind object) as they could use it for a wide variety of scenarios. Possible scenarios include but are not limited to:   
+
+* A code editor that reports the types and variables declared in a certain file
+* A Code editor that reports the methods and attributes of a class type
+* A 3D Environment that reports all the 3D models that are included, and can report the components of models
+* A Video Editor that stores videos, images, and audio in layers which are stores in scenes (such as the VSDC video editor)
+
+#### TFileNode
+
+Another use for nodes is the browsing of files and directories and because that is a common task, the _TFileNode_ is included in the _TrecLib_ library. It takes the interface of the _TObjectNode_ and piggy-backs off of the _TFileShell_ and _TDirectory_ classes.  
+
+Nodes that can be extended hold _TDirectory_ objects while nodes that cannot hold regular _TFileShell_ objects.
