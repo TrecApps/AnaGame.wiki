@@ -4,7 +4,7 @@ Because Anagame provides it's own resources (smart pointers, TObject, etc.), Ana
 
 * TDataArray<T>: The main type of container offered by Anagame and can be compared to _std::vector<T>_ in the form of holding data packed together.
 
-* TTrecPointerArray<T>: The successor to the _TArray<T>_ , this structor holds TrecPointers to it's elements but uses the dynamic array allocation strategy as the regular _TDataArray<T>_. If attempting to hold a certain type leads to compile errors, you could substitute it with _TDataArray<TrecPointer<T>>_ and you would effectively have the same container type (with a couple differences)
+* TTrecPointerArray<T>: The successor to the _TArray<T>_ , this structor holds TrecPointers to it's elements but uses the dynamic array allocation strategy as the regular _TDataArray<T>_. If attempting to hold a certain type leads to compile errors, you could substitute it with _TDataArray<TrecPointer <T> >_ and you would effectively have the same container type (with a couple differences)
 
 * TTrecPointerSoftArray<T>: Similar to the TTrecPointerArray<T>, but in case you feel that you need to store TrecPointerSoft instead.
 
