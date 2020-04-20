@@ -1,0 +1,17 @@
+Configuration is where you could store various properties to customize Anagame and fit its functionality to your unique needs. 
+
+There are three major sources for retrieving a property:
+
+1. User: Properties stored via the user Folder
+2. Public: Properties shared among-st all users
+3. System: utilizes Environment variables for properties
+
+When setting a property, You'll have to specify the property, value to set, and location to set the property at. You'll only be able to set the property one source at a time. Any attempt to set it a both the User and Public sources, for example, will fail and return false.
+
+bool SetAnagameVariable(TString& property, TString& value, config_source source = config_source::config_source_user);
+
+
+
+When retrieving a property, You'll not only need to specify the property, but also tell Anagame where to look. Here you could tell Anagame to look in multiple sources per call. If the property is not found, you'll simply get an empty _TString_.
+
+TString GetAnagameVariable(TString& property, config_source source = config_source::config_source_default);
