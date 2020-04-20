@@ -1,1 +1,45 @@
-d
+# Problem Statement
+
+Path Configuration is a module provided by Anagame to simplify management of the PATH configuration. As someone who uses _Git Bash_ a lot, one of the shortcomings  is being able to control command version utilizing the PATH variable. A common example would be the use of Python and how you might need both Python 2 and Python 3. You basically have to mess with the _.bashrc_ file and enter the right commands in order to get _python_ to point to one of the installations in PATH.  
+
+# Solution
+
+As a result, Anagame's TShell (see next section) provides a couple commands to make Path management easier and more organized. Instead of dumping all possible Command Paths into one variable that requires special manipulation to switch versions, TShell will organize paths by command and enter the current path configuration for you. If no path has been provided, then command processing might fall-back on the conventional PATH variable strategy.  
+
+## Tasks
+
+### Setting Paths
+
+#### Submit a possible path
+
+    `
+    bool SubmitPossiblePath(TString& command, TString& path);
+    `
+
+This function is used to submit a possible path for a given command. If the command is not currently registered, then the new command will be set to the possible path entered here. Otherwise, the command will stick to it's current path while adding the new path to it's list of possible paths.
+
+#### Set a path
+
+    `
+    UINT SetCurrentPath(TString& command, UINT number);
+    `
+
+This function is used to set a command by the index of possible paths held by the specific command. Note that the command has to be registered and the index cannot be out of bounds.  
+
+### Getting the paths
+
+#### Get the Current path
+
+    `
+    TString GetCurrentPath(TString& command);
+    `
+
+This function will return the current path of the given command, assuming it has been set.  
+
+#### Get Possible Path
+
+    `
+    TString GetPossiblePath(TString& command, UINT number);
+    `
+
+Retrieves the Possible path held at the specified index.  The TString returned will be empty if the command does not exist or the index provided is out of bounds.  
