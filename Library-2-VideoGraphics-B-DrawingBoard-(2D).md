@@ -1,0 +1,35 @@
+# Purpose
+
+_DrawingBoard_ is a major component of the _TWindow_ class (Tap Library) that Manages Drawing to the Window. In Windows, it serves as a Wrapper Class for Direct2D's ID2D1RenderTarget. As a result, it offers the following features:
+
+* Brush Generation (though you now get a _TBrush_ or a _TBitmapBrush_ rather than a raw _ID2D1Brush_)
+* Geometry Generation
+* Matrix Transformations - managing the alterations (transitions, skewing, rotation, and sizing) done to drawing
+* Layer Management - used for clipping some drawings (useful when implementing Scrolling)
+
+## 2D Vs. 3D
+
+The Drawing Board is always capable of Drawing 2D Content. However, it should be set for 3D content before 2D Content is mixed with 3D Content. There are two ways of configuring the DrawingBoard to support 3D Content:  
+
+1. Construct the Board with a _TrecPointer<TWindowEngine>_  
+Note: More information about the _TWindowEngine_ is provided in [a later section]
+
+    `
+    // Assume "d3dEngine" is a working TrecPointer<TWindowEngine> and "fact" is a working "TrecComPointer<ID2D1Factory1>" object
+
+    // We're using the "Self" method because "DrawingBoard" has a "SetSelf" method
+    TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, d3dEngine);
+    `
+
+2. Construct a 2D DrawingBoard and later call it's _Set3D_ method
+
+    `
+    // Assume "fact" is a working "TrecComPointer<ID2D1Factory1>" object and "win" an initialized "HWND" (Window Handle)
+    TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, win);
+
+    // Do Some 2D Drawing
+
+    // Create the "d3dEngine"
+    board->Set3D(d3dEngine);
+    `
+
