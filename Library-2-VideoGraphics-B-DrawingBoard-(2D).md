@@ -12,7 +12,7 @@ _DrawingBoard_ is a major component of the _TWindow_ class (Tap Library) that Ma
 The Drawing Board is always capable of Drawing 2D Content. However, it should be set for 3D content before 2D Content is mixed with 3D Content. There are two ways of configuring the DrawingBoard to support 3D Content:  
 
 1. Construct the Board with a _TrecPointer<TWindowEngine>_  
-Note: More information about the _TWindowEngine_ is provided in [a later section]
+Note: More information about the _TWindowEngine_ is provided in [a later section]  
 
     `
     // Assume "d3dEngine" is a working TrecPointer<TWindowEngine> and "fact" is a working "TrecComPointer<ID2D1Factory1>" object
@@ -21,7 +21,7 @@ Note: More information about the _TWindowEngine_ is provided in [a later section
     TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, d3dEngine);
     `
 
-2. Construct a 2D DrawingBoard and later call it's _Set3D_ method
+2. Construct a 2D DrawingBoard and later call it's _Set3D_ method  
 
     `
     // Assume "fact" is a working "TrecComPointer<ID2D1Factory1>" object and "win" an initialized "HWND" (Window Handle)
