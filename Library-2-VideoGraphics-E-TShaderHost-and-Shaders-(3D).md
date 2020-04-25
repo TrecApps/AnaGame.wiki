@@ -2,18 +2,19 @@
 
 This page is a long one, but if you don't plan of working with 3D support in Anagame, it can be safely skipped.  
 
-This Page assumes prior knowledge of Direct3D (including initialization, shaders, Input layout and constant buffers, etc.)
+This Page assumes prior knowledge of Direct3D (including initialization, shaders, Input layout and constant buffers, etc.)  
 
 It is intended for developers who wish to write more advanced shaders for Anagame, adding support for features such as:  
+
 * Lighting
 * Fog
 * Liquids
 * Textures
 * Blending
-* Tesselation
+* Tessellation
 * etc.
 
-While I don't anticipate these features needed substantial changes to the Engine Anagame provides, it remains a possibility. This page describes how shader programs work in Anagame. This knowledge should make it easier to extend their capabilities (if necessary).
+While I don't anticipate these features needed substantial changes to the Engine Anagame provides, it remains a possibility. This page describes how shader programs work in Anagame. This knowledge should make it easier to extend their capabilities (if necessary).  
 
 # Intro to Anagame Shaders
 
@@ -155,7 +156,7 @@ In this example, the Shader/GPU is expected to perform the MVP calculation.
 
 ### Code Example using the MVP Constant Buffer
 
-In this case, the CPU is expected to perform the Calculation
+In this case, the CPU is expected to perform the Calculation  
 
     `
     -|ConstantSize:64
@@ -232,10 +233,10 @@ This structure is used by the parser to track whether the File and Function stri
 	unsigned char purpose;	// What this buffer is used for (used by AnaGame)
     } ConstantBufferDescription;
     `  
-This is a structure used and set by the Parser to manage information about a shader’s constant buffer. This structure’s attributes are set when an attribute is set and then pushed onto an array once the object is declared (hence why you set the attributes **before** the object itself).
+This is a structure used and set by the Parser to manage information about a shader’s constant buffer. This structure’s attributes are set when an attribute is set and then pushed onto an array once the object is declared (hence why you set the attributes **before** the object itself).  
 
 For _bufferSlot_, make sure this attribute is different for each constant buffer.
-_ModelBuffer_ may be a redundant attribute, as the purpose could be used for whether it is a model buffer or something else.
+_ModelBuffer_ may be a redundant attribute, as the purpose could be used for whether it is a model buffer or something else.  
 
 Purpose is coded according to the following:
 1. (“Color”) the buffer is used for a color
@@ -248,20 +249,20 @@ Purpose is coded according to the following:
 
 ### Input Buffer Description
 
-Technically, this section describes the data layout of a USHORT used in the following method:
+Technically, this section describes the data layout of a USHORT used in the following method:  
 
     `
     TDataArray<D3D11_INPUT_ELEMENT_DESC>* getInputDescription(TDataArray<unsigned short>& bufferDesc, int& buffSize);
     `
 
-with the _bufferDesc_ containing the data needed to describe an Input Element. While technically not a structure, i feel that it is important to discuss it here.
+with the _bufferDesc_ containing the data needed to describe an Input Element. While technically not a structure, i feel that it is important to discuss it here.  
 
-Section:      3      2      1      0
-field:   0b | 0000 | 1111 | 0000 | 1111
+Section: ----- 3 ---- 2 ---- 1 ---- 0    
+field: -- 0b | 0000 | 1111 | 0000 | 1111  
 
 #### Section 0
 
-Known as _Input Purpose_ these bits are used to describe the Input field's purpose to DirectX. The following list (starting at 0) details each possible value in this set of bits. 
+Known as _Input Purpose_ these bits are used to describe the Input field's purpose to DirectX. The following list (starting at 0) details each possible value in this set of bits.  
 
 0. L"COLOR"
 1. L"NORMAL"
@@ -275,19 +276,19 @@ Known as _Input Purpose_ these bits are used to describe the Input field's purpo
 9. L"FOG"
 10. L"TESSFACTOR"
 
-Note: I personally am only familiar with the first four (and even Normal, I’m sketchy on). There was even a previous format that only supported the first four values, though this has since been dropped.
+Note: I personally am only familiar with the first four (and even Normal, I’m sketchy on). There was even a previous format that only supported the first four values, though this has since been dropped.  
 
 #### Section 1
 
-Data Width: The Size of each field (or cell in the earlier image) in the input section. If using a regular 4 byte integer or float, use 4. For a Double or a Long Long, use 8. The Current maximum is 15 (though most systems won’t need to use more)
+Data Width: The Size of each field (or cell in the earlier image) in the input section. If using a regular 4 byte integer or float, use 4. For a Double or a Long Long, use 8. The Current maximum is 15 (though most systems won’t need to use more)  
 
 #### Section 2
 
-Input Slot: There are actually only two logical values Direct3D accepts. I recommend keeping it 0 unless you know what you’re doing. I’m actually not sure what the other value will do.
+Input Slot: There are actually only two logical values Direct3D accepts. I recommend keeping it 0 unless you know what you’re doing. I’m actually not sure what the other value will do.  
 
 #### Section 3
 
-Data Count: The number of fields in the section. Typically, this number is usually three or 4. For example, if you are using three floats to represent the X, Y, and Z of a Vertex, this value should be three. If you have an additional W value in your input, this bit section should be 4. Again, the max is 15.
+Data Count: The number of fields in the section. Typically, this number is usually three or 4. For example, if you are using three floats to represent the X, Y, and Z of a Vertex, this value should be three. If you have an additional W value in your input, this bit section should be 4. Again, the max is 15.  
 
 ### ConstantBufferMark
 
@@ -307,14 +308,14 @@ This structure holds a shader object’s constant buffer as well as a marker sig
 
 The buff attribute is self-explanatory, so the label should be looked at:  
 
-bit:   7654 | 3 | 210
-    0b 1100 | 1 | 100
+bit: - 7654 | 3 | 210  
+--- 0b 1100 | 1 | 100
 
-bit's "210" describe what the constant buffer is used for - the values are available at the end of the _ConstantBufferDescription_ section.
+bit's "210" describe what the constant buffer is used for - the values are available at the end of the _ConstantBufferDescription_ section.  
 
-Bit 3 explains whether the buffer is for the model or not
+Bit 3 explains whether the buffer is for the model or not  
 
-Bits 7654 holds the index of the GPU register that points to the buffer
+Bits 7654 holds the index of the GPU register that points to the buffer  
 
 ### ShaderProgram
 
