@@ -1,4 +1,4 @@
-TML (or Tormonscript Markup Language) is a mark-up language diesigned with simplicity in mind, both in terms of writing it and in terms of parsing it. It was designed in late 2015, early 2016 as Anaface was being develop and the TControl class was being written. Using XML was not viable at the time.  
+TML (or Tormonscript Markup Language) is a mark-up language designed with simplicity in mind, both in terms of writing it and in terms of parsing it. It was designed in late 2015, early 2016 as Anaface was being develop and the TControl class was being written. Using XML was not viable at the time.  
 
 
 # TML Template
