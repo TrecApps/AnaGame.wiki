@@ -22,7 +22,7 @@ In this example, we created a Grid with 2 rows and 2 columns. Notice the "*". Th
 
 The first row, will take up 100 units, regardless as it does NOT have a * on it. the second row will take whatever height space is left.  
 
-#TLayoutEx
+# TLayoutEx
 
 The _TLayoutEx_ is similar to the _TLayout_, only it offers the ability to add or remove columns.
 
