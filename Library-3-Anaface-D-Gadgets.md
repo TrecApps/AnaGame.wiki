@@ -1,0 +1,33 @@
+# TGadgetControl
+
+This class provides a base through which Controls might have Extra functionality to provide and this have an extra component to draw and respond to, apart from the Text, Content, and Border that _TControl_ already provides,  
+
+## TRadioButton
+
+This is a Gadget control that organizes itself into various groups named by the TML fie. Radio Controls that identify with the same group are able to ensure that only one if them is selected at a time. When ever a gadget is selected to be active, it seeks out other radio buttons in the group and deactivates them.  
+
+The gadget drawn is a circle. If selected, the circle will be filled. Otherwise, the circle is whited-out.  
+
+## TCheckBox
+
+This is one of the simplest gadget controls available. It's only job is to report whether it is selected or not. Unlike the _TRadioButton_, it only needs to be concern with it's own status and not the status of any other control.  
+
+The gadget drawn is a box. If selected, the box will have an "X" in it.  
+
+## TComboBox
+
+This Control is meant to extend itself when selected. It comes with a default text to be displayed upon the first draw, but is meant to provide a set of alternative Strings to show upon being selected.  
+
+**Note: Currently, the Control is not responsive. It is possible that the Control should inherit from TFlyout as well and draw the extension when The _TWindow_ (Tap) has one set up.**
+
+## TTextControl
+
+This Control provides basic Text editing. It can be used for a multitude of purposes:  
+
+* Regular Text control that can be edited
+* Number meter, with an increment and decriment bar
+* password holder, which can even feature a peek button.
+
+### TPromptControl
+
+This Control extends the _TTextControl_ to take in commands from the user as if it was a terminal and submit the command to a _TShell_ (TrecLib). Each time it draws, it checks the TShell to see if it has any output to provide or if the process is still running.  
