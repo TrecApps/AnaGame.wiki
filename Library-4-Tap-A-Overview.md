@@ -1,0 +1,13 @@
+The _Tap_ Library is provided to wrap the resources in the underlying libraries and provide Objects in an interface that should make it easy to build Anagame apps by providing building blocks for them.  
+
+# TInstance
+
+This is the main Entry object for maintaining an Native Anagame Application. There should be one _TInstance_ object per running instance of an Anagame Application. It is through the _TInstance_ that your Application gets a WIndow and can request a regular window or an IDE window.  
+
+# TWindow
+
+The TWindow is the base class for Window Management. It is responsible for managing _Pages_ as well as holding the _DrawingBoard_ needed for 2D drawing and a possible _TWindowEngine_ needed for 3D drawing, the Drawing call, and catching messages directed at a specific Window.
+
+## TIdeWindow
+
+This window type extends the _TWindow_ and provided additional features such as _MiniApp's_ that represent a single line of work the User may be doing. It also provided multiple different page types that organize themselves into specific sections of the window so that the Window resembles an IDE Window, most similar to _Intelli-J_.  
