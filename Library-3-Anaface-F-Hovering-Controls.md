@@ -1,1 +1,17 @@
-Hover
+**Note: Development in this field is currently behind, so the information presented on this page is largely going to be more of an ideal scenario rather than how things currently work.**
+
+# Idea
+
+The idea behind these controls is that they are to be drawn by the Page after all of the other controls have been drawn and be the first to receive messages assuming they are currently initialized. In fact, it is even possible that it should be held by the Window, rather than the page, in the event that the contents spill outside the bounds of the page.  
+
+## TFlyout
+
+Intended to be the root Control for all Hovering controls, the _TFlyout_ currently extends the _TLayout_ class but may soon be rewritten to extend the _TControl_ class and offer a special draw method that implements drawing after the main cat of controls have drawn their content.  
+
+## TContextMenu
+
+The _TContextMenu_ which inherits from _TFlyout_, is intended to be Anagame's Context Menu, the menu that appears when you right click somewhere. 
+
+## TComboMenu (proposed)
+
+_TComboMenu_ shoudl be a new control held by instances of the _TComboBox_. When the ComboBox is clicked, this control should be drawn and when this control is clicked, it should send a message to the _TCombobox_ to update its contents.  
