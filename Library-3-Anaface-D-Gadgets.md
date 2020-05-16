@@ -18,7 +18,9 @@ The gadget drawn is a box. If selected, the box will have an "X" in it.
 
 This Control is meant to extend itself when selected. It comes with a default text to be displayed upon the first draw, but is meant to provide a set of alternative Strings to show upon being selected.  
 
-**Note: Currently, the Control is not responsive. It is possible that the Control should inherit from TFlyout as well and draw the extension when The _TWindow_ (Tap) has one set up.**
+The ComboBox (in the _flyouts_ branch) now holds a special class called the _TComboBoxExtension_, whise job it is to draw the list of Strings provided to it. _TComboBox_ holds the extension Object in a _TFlyouts_ object and when a click down and click-up is detected, it will send an event to the Page with the _TFlyout_ attached such that the _TWindow_ (Tap library) will attempt to draw it last and feed it Windows messages first.
+
+**Note: The change has only been made in the _flyouts_ branch. The _TComboBox_ remains broken in every other branch.** 
 
 ## TTextControl
 
