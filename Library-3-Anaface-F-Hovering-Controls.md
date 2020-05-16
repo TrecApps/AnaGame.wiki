@@ -6,7 +6,13 @@ The idea behind these controls is that they are to be drawn by the Page after al
 
 ## TFlyout
 
-Intended to be the root Control for all Hovering controls, the _TFlyout_ currently extends the _TLayout_ class but may soon be rewritten to extend the _TControl_ class and offer a special draw method that implements drawing after the main cat of controls have drawn their content.  
+### Mainstream branches
+
+Intended to be the root Control for all Hovering controls, the _TFlyout_ currently extends the _TLayout_ class but may soon be rewritten to extend the _TControl_ class and offer a special draw method that implements drawing after the main cast of controls have drawn their content.  
+
+### _flyouts_ branch
+
+In the _flyouts_ branch, the _TFlyout_ has been completely revamped. It no longer extends the _TControl_ but rather serves as a special class that the Tap library's _TWindow_ can hold on to as a control to draw last and send click messages to first. 
 
 ## TContextMenu
 
@@ -14,4 +20,4 @@ The _TContextMenu_ which inherits from _TFlyout_, is intended to be Anagame's Co
 
 ## TComboMenu (proposed)
 
-_TComboMenu_ shoudl be a new control held by instances of the _TComboBox_. When the ComboBox is clicked, this control should be drawn and when this control is clicked, it should send a message to the _TCombobox_ to update its contents.  
+_TComboMenu_ should be a new control held by instances of the _TComboBox_. When the ComboBox is clicked, this control should be drawn and when this control is clicked, it should send a message to the _TCombobox_ to update its contents.  
