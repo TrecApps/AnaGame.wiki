@@ -74,3 +74,9 @@ Each handler method is virtual in the event a sub-class has a specific task to p
 ## Child Control management
 
 TControl's also manage a collection of child controls. 
+
+# TControl is the Root Control of (most) controls
+
+Should be updated soon
+
+![TControl Hierarchy](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Read_me_images/Control%20Hierarchy.png)
