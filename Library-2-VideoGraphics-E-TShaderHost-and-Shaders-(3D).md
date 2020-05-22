@@ -120,7 +120,7 @@ This is where the vertex input “buff” “object” comes in regarding the TM
 * BufferWidth: the number of bytes per variable in the Vertex Buffer
 * BufferSize: the number of variables in the section of the buffer
 
-**To-Do: Add Image**  
+![Image of Vertex](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Read_me_images/Vertex%20Show.png)
 
 ## Constant Buffers (**-->Const**)
 
