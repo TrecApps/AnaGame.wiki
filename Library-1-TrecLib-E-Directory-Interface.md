@@ -6,17 +6,14 @@ The Directory Interface is a series of Functions designed to provide quick folde
 * cd_AppData: The location of the User's AppData folder
 * cd_Desktop: The location of the User's Desktop folder
 * cd_Documents: The location of the User's Documents folder
-
 * cd_Music: The location of the User's Music folder
 * cd_Pictures: The location of the User's Pictures folder
 * cd_Videos: The location of the User's Video folder
 * cd_Downloads: The location of the User's Downloads folder
-
 * cd_public: The location of the public home folder
 * cd_public_Desktop: The location of the Public Desktop Folder
 * cd_public_Documents: The location of the Public Documents Folder
 * cd_public_Downloads: The location of the Public Downloads Folder
-
 * cd_public_Music: The location of the Public Music Folder
 * cd_public_pictures: The location of the Public Pictures Folder
 * cd_public_videos: The location of the Public Videos Folder
