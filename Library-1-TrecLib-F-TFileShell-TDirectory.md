@@ -22,7 +22,8 @@ If the TString _path_ has a path that references a folder, the _fileInfo_ pointe
 
     if (fileInfo.Get() && fileInfo->IsDirectory())
     {
-        TrecSubPointer<TFileShell, TDirectory> folderInfo = TrecPointerKey::GetTrecSubPointerFromTrec<TFileShell, TDirectory>(fileInfo);
+        TrecSubPointer<TFileShell, TDirectory> folderInfo = TrecPointerKey::GetTrecSubPointerFromTrec
+            <TFileShell, TDirectory>(fileInfo);
 
         // Note: Ideally, we should do a null check on folderInfo as theoretically we might not have a TDirectory in
         //     which case the TrecSubPointer would report being null. However, this should not happen as only a 
