@@ -1,6 +1,16 @@
 # Overview
 
-The Directory Interface is a series of Functions designed to provide quick folder path generation. The functions return a _TString_ specifying the folder requested. The following folders are available:  
+The Directory Interface is a series of Functions designed to provide quick folder path generation. The functions return a _TString_ specifying the folder requested. 
+
+Two functions are offered by the Directory Interface:  
+
+* TString GetDirectory(CentralDirectories cd)
+  Retrieves the Directory requested via the CentralDirectories enum class (values are bulleted above)  
+
+* TString GetDirectoryWithSlash(CentralDirectories cd)
+  Retireves the same path as _GetDirectory_ but slashes are added at the end.
+
+The following folders are available (via the values for the _CentralDirectories_ enumeration):  
 
 * cd_Executable: The location of the Native application currently running
 * cd_AppData: The location of the User's AppData folder
@@ -17,18 +27,7 @@ The Directory Interface is a series of Functions designed to provide quick folde
 * cd_public_Music: The location of the Public Music Folder
 * cd_public_pictures: The location of the Public Pictures Folder
 * cd_public_videos: The location of the Public Videos Folder
-
 * cd_User: the location of the **HOME** Directory
-
-Two functions are offered by the Directory Interface for these directories:  
-
-* TString GetDirectory(CentralDirectories cd)
-
-  Retrieves the Directory requested via the CentralDirectories enum class (values are bulleted above)  
-
-* TString GetDirectoryWithSlash(CentralDirectories cd)
-
-  Retireves the same path as _GetDirectory_ but slashes are added at the end.
 
 ## Shadow Directories
 
