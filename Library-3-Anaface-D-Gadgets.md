@@ -33,3 +33,20 @@ This Control provides basic Text editing. It can be used for a multitude of purp
 ### TPromptControl
 
 This Control extends the _TTextControl_ to take in commands from the user as if it was a terminal and submit the command to a _TShell_ (TrecLib). Each time it draws, it checks the TShell to see if it has any output to provide or if the process is still running.  
+
+# Links to rest of the Wiki:
+
+[Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
+
+### Libraries
+
+* [TrecLib Overview](https://github.com/TrecApps/AnaGame/wiki/Library-1--TrecLib-A--Overview)
+* [VideoGraphics Overview](https://github.com/TrecApps/AnaGame/wiki/Library-2-VideoGraphics-A-Overview)
+* [Anaface Overview](https://github.com/TrecApps/AnaGame/wiki/Library-3-Anaface-A-Overview)
+* [Tap Overview](https://github.com/TrecApps/AnaGame/wiki/Library-4-Tap-A-Overview)
+
+### Topics
+
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
