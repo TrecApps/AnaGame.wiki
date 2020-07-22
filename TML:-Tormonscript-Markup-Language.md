@@ -76,3 +76,20 @@ AnaGame currently has two specific readers: TML and HTML. Hopefully, an XML read
 There are also three major parsers implemented within the libraries: AnafaceParser (Anaface), ShaderParser (VideoGraphics), and HTMLParser (Anaface). Parsers are not meant to care about what type of reader is calling them. Currently, the HTMLParser is called by the HTML Reader while the other two are used by the TML Reader.  
 
 **NOTE: The HTML Parser is extremely out-dated and might be marked for deprecation.**
+
+# Links to rest of the Wiki:
+
+[Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
+
+### Libraries
+
+* [TrecLib Overview](https://github.com/TrecApps/AnaGame/wiki/Library-1--TrecLib-A--Overview)
+* [VideoGraphics Overview](https://github.com/TrecApps/AnaGame/wiki/Library-2-VideoGraphics-A-Overview)
+* [Anaface Overview](https://github.com/TrecApps/AnaGame/wiki/Library-3-Anaface-A-Overview)
+* [Tap Overview](https://github.com/TrecApps/AnaGame/wiki/Library-4-Tap-A-Overview)
+
+### Topics
+
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
