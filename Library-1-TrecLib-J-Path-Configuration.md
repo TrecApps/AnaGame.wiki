@@ -43,3 +43,20 @@ This function will return the current path of the given command, assuming it has
     `
 
 Retrieves the Possible path held at the specified index.  The TString returned will be empty if the command does not exist or the index provided is out of bounds.  
+
+# Links to rest of the Wiki:
+
+[Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
+
+### Libraries
+
+* [VideoGraphics Overview](https://github.com/TrecApps/AnaGame/wiki/Library-2-VideoGraphics-A-Overview)
+* [Anaface Overview](https://github.com/TrecApps/AnaGame/wiki/Library-3-Anaface-A-Overview)
+* [Tap Overview](https://github.com/TrecApps/AnaGame/wiki/Library-4-Tap-A-Overview)
+
+### Topics
+
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
+* [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
