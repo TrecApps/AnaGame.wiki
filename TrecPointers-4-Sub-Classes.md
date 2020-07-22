@@ -61,3 +61,20 @@ You now have a pointer that gives you access to U methods/attributes
     // Getting a new TrecSubPointer from the TrecSubPointerSoft
     TrecSubPointer<T, U> sub_2 = TrecPointerKey::GetSubPointerFromSoft<T, U>(softSub);
     `  
+
+# Links to rest of the Wiki:
+
+[Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
+
+### Libraries
+
+* [TrecLib Overview](https://github.com/TrecApps/AnaGame/wiki/Library-1--TrecLib-A--Overview)
+* [VideoGraphics Overview](https://github.com/TrecApps/AnaGame/wiki/Library-2-VideoGraphics-A-Overview)
+* [Anaface Overview](https://github.com/TrecApps/AnaGame/wiki/Library-3-Anaface-A-Overview)
+* [Tap Overview](https://github.com/TrecApps/AnaGame/wiki/Library-4-Tap-A-Overview)
+
+### Topics
+
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
