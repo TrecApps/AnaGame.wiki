@@ -45,3 +45,20 @@ _NativeFunctions_ have the following jobs:
 * Make sure that the objects in _params_ can be converted into the proper parameters for it's dedicated function/method
     * If it can - call the method/function
     * If it can't - (such as not enough parameters or some type mismatch) document the issue in the _ret_ parameter
+
+# Links to rest of the Wiki:
+
+[Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
+
+### Libraries
+
+* [TrecLib Overview](https://github.com/TrecApps/AnaGame/wiki/Library-1--TrecLib-A--Overview)
+* [VideoGraphics Overview](https://github.com/TrecApps/AnaGame/wiki/Library-2-VideoGraphics-A-Overview)
+* [Anaface Overview](https://github.com/TrecApps/AnaGame/wiki/Library-3-Anaface-A-Overview)
+* [Tap Overview](https://github.com/TrecApps/AnaGame/wiki/Library-4-Tap-A-Overview)
+
+### Topics
+
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
