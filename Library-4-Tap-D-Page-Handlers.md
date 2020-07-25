@@ -1,6 +1,8 @@
-In the Tap library, Anagame introduces the Page-handler architexture in which a Page holds content (i.e. a series of controls) and the handler responds to events that a control may generate. The _Page_ class is pretty concrete (with the one exception being the existence of IDEPages) but the _EventHandler_ is abstract, meaning Anagame expects it to be extended to serve specific purposes.  
+In the Tap library, Anagame introduces the Page-handler architecture in which a Page holds content (i.e. a series of controls) and the handler responds to events that a control may generate. The _Page_ class is pretty concrete (with the one exception being the existence of IDEPages) but the _EventHandler_ is abstract, meaning Anagame expects it to be extended to serve specific purposes.  
 
 On this specific page, we will focus on the regular Page as it pertains to the _TWindow_, which ideally should hold one page and one handler for that page.  
+
+![Page/Handler in a Window](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Tap/Page%20Space.png)
 
 # Page
 
