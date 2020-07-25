@@ -32,7 +32,6 @@ Note: More information about the _TWindowEngine_ is provided in [a later section
     TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, win);
     
     // Do Some 2D Drawing
-    
     // Create the "d3dEngine"
     board->Set3D(d3dEngine);`
   
