@@ -7,6 +7,8 @@ _DrawingBoard_ is a major component of the _TWindow_ class (Tap Library) that Ma
 * Matrix Transformations - managing the alterations (transitions, skewing, rotation, and sizing) done to drawing
 * Layer Management - used for clipping some drawings (useful when implementing Scrolling)
 
+![Drawing Board Features](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Video%20graphics/Drawing%20Board.png)
+
 ## 2D Vs. 3D
 
 The Drawing Board is always capable of Drawing 2D Content. However, it should be set for 3D content before 2D Content is mixed with 3D Content. There are two ways of configuring the DrawingBoard to support 3D Content:  
