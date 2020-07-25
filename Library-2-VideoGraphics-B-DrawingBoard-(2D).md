@@ -17,24 +17,24 @@ The Drawing Board is always capable of Drawing 2D Content. However, it should be
 Note: More information about the _TWindowEngine_ is provided in [a later section]  
 
     
-    // Assume "d3dEngine" is a working TrecPointer<TWindowEngine> and "fact" is a working 
-    // "TrecComPointer<ID2D1Factory1>" object
+`    // Assume "d3dEngine" is a working TrecPointer<TWindowEngine> and "fact" is a working `
+    `// "TrecComPointer<ID2D1Factory1>" object`
     
-    // We're using the "Self" method because "DrawingBoard" has a "SetSelf" method
-    TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, d3dEngine);
+    `// We're using the "Self" method because "DrawingBoard" has a "SetSelf" method`
+    `TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, d3dEngine);`
       
 
 2. Construct a 2D DrawingBoard and later call it's _Set3D_ method  
 
      
-    // Assume "fact" is a working "TrecComPointer<ID2D1Factory1>" object and "win" an initialized "HWND"
-    // (Window Handle)
-    TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, win);
+`    // Assume "fact" is a working "TrecComPointer<ID2D1Factory1>" object and "win" an initialized "HWND"`
+    `// (Window Handle)`
+    `TrecPointer<DrawingBoard> board = TrecPointerKey::GetNewSelfTrecPointer<DrawingBoard>(fact, win);`
     
-    // Do Some 2D Drawing
+    `// Do Some 2D Drawing`
     
-    // Create the "d3dEngine"
-    board->Set3D(d3dEngine);
+    `// Create the "d3dEngine"`
+    `board->Set3D(d3dEngine);`
   
 
 # Links to rest of the Wiki:
