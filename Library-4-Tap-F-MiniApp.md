@@ -8,7 +8,13 @@ MiniApp's are provided in order to organize certain Page-Handlers that that coul
   * a 3D Page-Handler holding the 3D control
   * A Page-Handler holding controls to the Camera of that 3D Control
 
+![Role of MiniApps](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Tap/Mini-App%202.png)
+
 MiniApp's are held by the _TIdeWindow_ and the _MiniApp_ can call upon the window to provide specific Pages and handlers. For instance, the _TIdeWindow_ can provide the built-in Terminal Page/Handler, Arena Page/Handler, Camera Page/Handler, etc. They could also, through the application that defines it, provide it's own handler and Page TML file and simply register those Pages and Handlers in the _TIdeWindow_.
+
+# MiniApp Generation
+
+![](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Tap/Mini-App.png)
 
 # Links to rest of the Wiki:
 
