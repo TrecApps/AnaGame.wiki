@@ -10,6 +10,8 @@ Animations are supported in multiple libraries and are used to cause gradual cha
   * Provides the AnimationManager
   * Page and TWindow work together to set up Animations in a StoryBoard
 
+![Management of Animation Resources](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Animations/1.png)
+
 # Grouping
 
 There are three major levels involved in managing Animations:
@@ -51,6 +53,8 @@ Once a Page has set itself up and collected StoryBoards and Animation Builders, 
   d. If the StoryBoard for this Animation is acquired, the Animation is added to it. Otherwise, it is added to a special _begin_ StoryBoard in the _TAnimationManager_
 4. StoryBoards are added to the _TAminationManager_
 5. The Begin StoryBoards and Persistant StoryBoards are started
+
+![Animation Generation](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Animations/5.png)
 
 # Declaring an Animation
 
