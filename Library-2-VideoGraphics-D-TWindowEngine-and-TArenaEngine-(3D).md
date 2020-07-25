@@ -18,6 +18,8 @@ The _TWindowEngine_ holds shaders native to Anagame. The _TArenaEngine_ holds sh
 
 Because of the complexity of shader manipulation, the shaders and _TShaderHost_ are covered in the next section.
 
+![](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Video%20graphics/Engine.png)
+
 # Links to rest of the Wiki:
 
 [Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
