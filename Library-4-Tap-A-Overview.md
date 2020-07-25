@@ -8,6 +8,8 @@ This is the main Entry object for maintaining an Native Anagame Application. The
 
 The TWindow is the base class for Window Management. It is responsible for managing _Pages_ as well as holding the _DrawingBoard_ needed for 2D drawing and a possible _TWindowEngine_ needed for 3D drawing, the Drawing call, and catching messages directed at a specific Window.
 
+![Window vs Instance](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Tap/TInstance%20TWindow.png)
+
 ## TIdeWindow
 
 This window type extends the _TWindow_ and provided additional features such as _MiniApp's_ that represent a single line of work the User may be doing. It also provided multiple different page types that organize themselves into specific sections of the window so that the Window resembles an IDE Window, most similar to _Intelli-J_.  
