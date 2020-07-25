@@ -21,6 +21,8 @@ Anaface (in Windows) uses Direct2D and DirectWrite to render controls (and the V
             * TPromptControl: Holds a TShell and accepts command and prints their output
         * TComboBox: Holds a drop-down menu that selects an option
 
+![Updated Chart of all the Controls currently available](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Anaface/All%20Controls.png)
+
 # Building an Anaface
 
     1. Application identifies the TML file it wishes to use for its Anaface
