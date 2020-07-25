@@ -67,6 +67,8 @@ Here, we tell the Instance the specs of our main WIndow using a _WNDCLASSEXW_ st
   a. _t_window_type_plain_ (default, hence it's not shown in the above code) - produces a regular _TWindow_
   b. _t_window_type_ide_: Produces a Window that organizes it's drwing space into sections, allowing for multiple Page/Handlers to be held in the same Window
 
+![Instance initialization](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Tap/Initialization.png)
+
 # Links to rest of the Wiki:
 
 [Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
