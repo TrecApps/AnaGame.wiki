@@ -12,6 +12,9 @@ Anagame is designed to be an Environment through which App/Game development can 
 * Tap: Provides Windows, Pages, and Instances required to make an Anagame application run
 * TrecCode: Holds Environments through which a project-oriented Application might use for management. Also intended to provide a dedicated Anagame Compiler
 
+
+![Overview of Anagame](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Project%20Overview.png)
+
 Other Libraries Currently Present, though not yet fully integrated in the stack:
 
 * TcDataStruct: Support library for TrecCode, providing Variable management and an Interpreter Interface
@@ -33,7 +36,6 @@ Other Libraries Currently Present, though not yet fully integrated in the stack:
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
 
-![Overview of Anagame](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Project%20Overview.png)
 
 
 
