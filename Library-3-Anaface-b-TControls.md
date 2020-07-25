@@ -21,6 +21,8 @@ _TControls_ are the root controls in Anagame's UI Library - Anaface. As such, th
     c. Child Controls will be managed
 4. Whenever _onDraw_ is called, _TControl_ will check to see which state it is in (_normal_, _ms hover_, or _click_) and draw the appropriate objects.
 
+![Basic flow of Control for TControl Generation](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Anaface/onCreate.png)
+
 # Functionality offered
 
 ## Location management
