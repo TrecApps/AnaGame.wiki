@@ -30,6 +30,8 @@ The _TLayoutEx_ is similar to the _TLayout_, only it offers the ability to add o
 
 This control extends the _TLayoutEx_ and is intended to offer potential Excel functionality to Anaface. This control is a work in progress and should definitely be revamped.
 
+![Heiarchy of TLayouts](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Anaface/Layouts.png)
+
 # Links to rest of the Wiki:
 
 [Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
