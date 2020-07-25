@@ -33,7 +33,7 @@ Other Libraries Currently Present, though not yet fully integrated in the stack:
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
 
-
+![Overview of Anagame](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Project%20Overview.png)
 
 
 
