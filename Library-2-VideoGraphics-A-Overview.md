@@ -1,4 +1,8 @@
-The VideoGraphics Library is the second lowest level library (for now) and it's purpose is to wrap Graphics Library Resources into an Anagame interface. The Windows version wraps Direct2D/Direct3D into objects. Upper-level libraries that previously used Direct2D resources directly (such as Anaface using _ID2D1RenderTargets_ and _ID2D1Brushes_ ) will now use them indirectly (through classes such as _DrawingBoard_ and _TBrush_). This should make resource management easier for upper-level libraries as well as make it easier to port Anagame over to non-Windows platforms such as Linux, where Anaface could use the DrawingBoard that uses OpenGL or another comparable library.  
+The VideoGraphics Library is the second lowest level library (for now) and it's purpose is to wrap Graphics Library Resources into an Anagame interface. The Windows version wraps Direct2D/Direct3D into objects. Upper-level libraries that previously used Direct2D resources directly (such as Anaface using _ID2D1RenderTargets_ and _ID2D1Brushes_ ) will now use them indirectly (through classes such as _DrawingBoard_ and _TBrush_). This should make resource management easier for upper-level libraries as well as make it easier to port Anagame over to non-Windows platforms such as Linux, where Anaface could use the DrawingBoard that uses OpenGL or another comparable library. 
+
+Is anyone up for memorizing all of the Resources that the Anagame Objects have to manage?
+
+![Resources manages by VideoGraphics](https://github.com/TrecApps/AnaGame/blob/master/Documentation/Video%20graphics/Resources.png) 
 
 # 2D Support
 
