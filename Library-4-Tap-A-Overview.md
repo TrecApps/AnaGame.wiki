@@ -32,7 +32,7 @@ This window type extends the _TWindow_ and provided additional features such as 
 
 ### Topics
 
-* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
-* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/Topic-Animations)
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)

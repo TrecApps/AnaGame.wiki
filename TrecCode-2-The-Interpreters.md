@@ -59,8 +59,8 @@ _NativeFunctions_ have the following jobs:
 
 ### Topics
 
-* [TML](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
-* [Animations](https://github.com/TrecApps/AnaGame/wiki/TML:-Tormonscript-Markup-Language)
+* [TML](https://github.com/TrecApps/AnaGame/wiki/TML-Tormonscript-Markup-Language)
+* [Animations](https://github.com/TrecApps/AnaGame/wiki/Topic-Animations)
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
   * [Interpreters](https://github.com/TrecApps/AnaGame/wiki/TrecCode-2-The-Interpreters)
   * [Variables](https://github.com/TrecApps/AnaGame/wiki/TrecCode-3-The-Variables)
