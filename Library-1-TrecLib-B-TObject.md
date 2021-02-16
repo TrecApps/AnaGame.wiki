@@ -15,7 +15,9 @@ Allows the object to represent itself in String form (inspired by Java's toStrin
 
 ### Note:
 
-In the **env_multi_thread_3** branch, the *TObject* gained additional functionality. Through the protected methods of *ThreadLock* and *ThreadRelease*, The TObject makes use of critical sections to allow sub classes to offer thread protection against critical operations and memory pointers. *ThreadLock* allows a thread to manipulate data and if another thread tries to access it, it will be blocked until the owner thread calls *ThreadRelease*.
+In the **env_multi_thread_3** branch, the *TObject* gained additional functionality. Through the protected methods of *ThreadLock* and *ThreadRelease*, The *TObject* makes use of critical sections to allow sub classes to offer thread protection against critical operations and memory pointers. *ThreadLock* allows a thread to manipulate data and if another thread tries to access it, it will be blocked until the owner thread calls *ThreadRelease*.
+
+The **env_multi_thread_3** branch will likely be merged into the **environment** branch.
 
 # Links to rest of the Wiki:
 
