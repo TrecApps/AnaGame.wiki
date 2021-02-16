@@ -12,6 +12,11 @@ Intended for enabling code to retrieve a value in String form from an attribute 
 
 Allows the object to represent itself in String form (inspired by Java's toString() method.
 
+
+### Note:
+
+In the **env_multi_thread_3** branch, the *TObject* gained additional functionality. Through the protected methods of *ThreadLock* and *ThreadRelease*, The TObject makes use of critical sections to allow sub classes to offer thread protection against critical operations and memory pointers. *ThreadLock* allows a thread to manipulate data and if another thread tries to access it, it will be blocked until the owner thread calls *ThreadRelease*.
+
 # Links to rest of the Wiki:
 
 [Anagame Overview](https://github.com/TrecApps/AnaGame/wiki/Anagame-(For-Windows))
