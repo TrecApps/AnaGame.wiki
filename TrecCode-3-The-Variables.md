@@ -4,7 +4,12 @@ Variables are defined by the abstract _TVariable_ class and its (currently) five
 2. String: Holds a TString
 3. Collection: Holds a collection, which can act like a JavaScript object, tuple, array, dictionary, etc.
 4. Native Object: Represents a native (C++) level object that extends _TObject_
-5. Interpreters: An instance of a sub-class of _TInterpreter_
+5. Interpreters: An instance of a sub-class of _TcInterpreter_
+6. Interpreter Generators: An object that holds a function blueprint and Clones them when Requested
+7. Accessor: Variable that holds two interpreters, intended to be a getter and setter
+8. Special Values: Variables that represent values that don't fall into other categories, such as _undefined_ or _NaN_ (Not a number)
+9. iterator: Variable that calls a method repeatedly or goes through a collection
+10. Async: Represent a series of functions to call in a separete thread.
 
 # Primitive (_TPrimitiveVariable_)
 
@@ -24,9 +29,17 @@ Holds a collection of variables, or can serve as an array. Because each language
 
 Holds a reference to a Native (most likely C++) level object - which, in conjunction with a TNativeInterpretor and a function representing a method, can be used to access methods for that object from the interpreter.
 
-# Interpreter (_TInterpretor_)
+# Interpreter (_TcInterpretor_)
 
 If a language supports storing functions/methods in variables, then interpreters implementing that language should be able to store other instances of an interpreter in a variable to be called when the right tokens are read.
+
+# Accessor
+
+Can hold a getter and setter interpreter.
+
+# Async
+
+Holds a main Interpreter and a series of resolve and Reject Interpreters, writen to be processed in a separate thread from the Caller,
 
 # Links to rest of the Wiki:
 
