@@ -32,5 +32,6 @@ Initially, most of the infrastructure was supposed to be in this library, but en
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
   * [Interpreters](https://github.com/TrecApps/AnaGame/wiki/TrecCode-2-The-Interpreters)
   * [Variables](https://github.com/TrecApps/AnaGame/wiki/TrecCode-3-The-Variables)
+  * [JavaScript Examples](https://github.com/TrecApps/AnaGame/wiki/TrecCode-4-JavaScript-as-an-Example)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
 * [Video Support](https://github.com/TrecApps/AnaGame/wiki/Video-Support-1-Overview)
