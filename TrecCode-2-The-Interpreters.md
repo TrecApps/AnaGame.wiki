@@ -124,3 +124,4 @@ _NativeFunctions_ have the following jobs:
   * [Interpreters](https://github.com/TrecApps/AnaGame/wiki/TrecCode-2-The-Interpreters)
   * [Variables](https://github.com/TrecApps/AnaGame/wiki/TrecCode-3-The-Variables)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
+* [Video Support](https://github.com/TrecApps/AnaGame/wiki/Video-Support-1-Overview)
