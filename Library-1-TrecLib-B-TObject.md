@@ -17,7 +17,7 @@ Allows the object to represent itself in String form (inspired by Java's toStrin
 
 In the **env_multi_thread_3** branch, the *TObject* gained additional functionality. Through the protected methods of *ThreadLock* and *ThreadRelease*, The *TObject* makes use of critical sections to allow sub classes to offer thread protection against critical operations and memory pointers. *ThreadLock* allows a thread to manipulate data and if another thread tries to access it, it will be blocked until the owner thread calls *ThreadRelease*.
 
-The **env_multi_thread_3** branch will likely be merged into the **environment** branch.
+This functionality can now be found in most of the branches including _Master_, _develop_, _environment_, _Video_3D_
 
 # Links to rest of the Wiki:
 
@@ -46,3 +46,4 @@ The **env_multi_thread_3** branch will likely be merged into the **environment**
 * [Animations](https://github.com/TrecApps/AnaGame/wiki/Topic-Animations)
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
+* [Video Support](https://github.com/TrecApps/AnaGame/wiki/Video-Support-1-Overview)
