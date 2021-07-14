@@ -11,9 +11,9 @@ Sometimes, when a Partial Topology is created, Media Foundation might see fit to
 * [Animations](https://github.com/TrecApps/AnaGame/wiki/Topic-Animations)
 * [TrecCode Overview](https://github.com/TrecApps/AnaGame/wiki/TrecCode-1-The-Libraries)
 * [TrecPointers](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-1-Overview)
-  * [TrecPointer Initialization](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-2-Initializing)
-  * [COM Objects for DirectX](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-3-COM-objects)
-  * [Sub-Classes](https://github.com/TrecApps/AnaGame/wiki/TrecPointers-4-Sub-Classes)
+* [Video Support](https://github.com/TrecApps/AnaGame/wiki/Video-Support-1-Overview)
+  * [Anaface Integration](https://github.com/TrecApps/AnaGame/wiki/Video-Support-2-Anaface-Integration)
+  * [Attempts to mix with the Drawing Board](https://github.com/TrecApps/AnaGame/wiki/Video-Support-3-Attempts-to-mix-with-the-DrawingBoard)
 
 
 
